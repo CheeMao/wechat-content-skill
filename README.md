@@ -1,3 +1,5 @@
+
+
 # WeChat Content Skill (wechat-content-skill)
 
 这是一个专为微信公众号创作者设计的 **AI Agent Skill**。它不是一个简单的工具箱，而是一个具备"深度思考"能力的创作助理。
@@ -73,6 +75,7 @@ wechat-content-skill/
 │   ├── sources/            # 原始素材片段
 │   └── index.json          # 知识库索引
 ├── templates/              # 内部使用的结构定义 (用户无需手动修改)
+├── examples/               # 工作流程示例
 └── scripts/                # 辅助脚本
 ```
 
